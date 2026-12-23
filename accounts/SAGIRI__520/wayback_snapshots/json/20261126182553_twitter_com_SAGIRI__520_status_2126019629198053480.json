@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868259773067476992",
+    "conversation_id": "2125846337271062939",
+    "created_at": "2026-11-26T18:25:53.000Z",
+    "display_text_range": [
+      17,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T19:25:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126019629198053480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1619889351726616576",
+          "start": 0,
+          "username": "NathanGutowski3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126019629198053480",
+    "in_reply_to_user_id": "1619889351726616576",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125879415569539473",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NathanGutowski3 踢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868259773067476992",
+        "conversation_id": "2125846337271062939",
+        "created_at": "2026-11-26T18:25:53.000Z",
+        "display_text_range": [
+          17,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T19:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126019629198053480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1619889351726616576",
+              "start": 0,
+              "username": "NathanGutowski3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126019629198053480",
+        "in_reply_to_user_id": "1619889351726616576",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125879415569539473",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NathanGutowski3 踢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1619889351726616576",
+        "conversation_id": "2125846337271062939",
+        "created_at": "2026-11-26T09:08:44.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:08:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125879415569539473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1868259773067476992",
+              "start": 0,
+              "username": "SAGIRI__520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125879415569539473",
+        "in_reply_to_user_id": "1868259773067476992",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125846337271062939",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SAGIRI__520 蹲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2126019629198053480",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 388,
+          "following_count": 123,
+          "like_count": 505,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 775
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-30T02:45:21.000Z",
+        "description": "ns/Identity V/JOJO/sm/仮面ライダー/Sally face… 此账号为个人观赏用号，发点碎碎念日常， 主页与关注页成分复杂，转推内容包括但不限于 18➕/女同/男同/4i/血图/猎奇/自残/地狱笑话/我推/游戏/周边/猫 /🏉🏏/🎩🔦/⚓🤠/od/建政（非常不能接受的对家会屏蔽 请谨慎关注",
+        "id": "1619889351726616576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125997695768711511",
+        "name": "サボテン🌵",
+        "pinned_tweet_id": "2067160282724733150",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619889351726616576/1675057729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1619935092000038914/X3uXRxGw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 290,
+          "like_count": 1251,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 3037
+        },
+        "url": "",
+        "username": "NathanGutowski3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

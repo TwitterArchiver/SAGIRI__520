@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868259773067476992",
+    "conversation_id": "2130567086426767677",
+    "created_at": "2026-12-09T07:35:52.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T08:35:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130567086426767677"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qihouu/status/…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/qihouu/status/2130537672926199922",
+          "start": 2,
+          "url": "https://t.co/K7dFX5UJke"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130567086426767677",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130537672926199922",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "挂 https://t.co/K7dFX5UJke"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130537655507259392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEwtakakAARR1N.jpg",
+        "width": 988
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130537655519875072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEwtanbEAAW_Yk.jpg",
+        "width": 994
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868259773067476992",
+        "conversation_id": "2130567086426767677",
+        "created_at": "2026-12-09T07:35:52.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:35:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130567086426767677"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qihouu/status/…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/qihouu/status/2130537672926199922",
+              "start": 2,
+              "url": "https://t.co/K7dFX5UJke"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130567086426767677",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130537672926199922",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "挂 https://t.co/K7dFX5UJke"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130537655507259392",
+            "3_2130537655519875072"
+          ]
+        },
+        "author_id": "2088699378252836865",
+        "conversation_id": "2130537672926199922",
+        "created_at": "2026-12-09T05:38:59.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T06:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130537672926199922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jojqoMRYDh",
+              "end": 71,
+              "expanded_url": "https://x.com/qihouu/status/2130537672926199922/photo/1",
+              "media_key": "3_2130537655507259392",
+              "start": 48,
+              "url": "https://t.co/jojqoMRYDh"
+            },
+            {
+              "display_url": "pic.x.com/jojqoMRYDh",
+              "end": 71,
+              "expanded_url": "https://x.com/qihouu/status/2130537672926199922/photo/2",
+              "media_key": "3_2130537655519875072",
+              "start": 48,
+              "url": "https://t.co/jojqoMRYDh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130537672926199922",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130537655507259392"
+          },
+          {
+            "media_key": "3_2130537655519875072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 531,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "注意这两个是同一个人的账号，但很有可能不止这两个，因为微信赞赏码都是一样的，已经很多个人被骗了 https://t.co/jojqoMRYDh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2130567086426767677",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 383,
+          "following_count": 119,
+          "like_count": 508,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 805
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T18:49:05.000Z",
+        "description": "INFJ｜oder💊｜🔪👋🏻🩸｜有精神疾病但不想透露\n健全逼全家死光 身心女 欢迎互fo呀\n出厂日期：2010.10.17｜173cm/45kg",
+        "id": "2088699378252836865",
+        "is_identity_verified": false,
+        "location": "(｡ì _ í｡)",
+        "most_recent_tweet_id": "2130552789583720816",
+        "name": "秋后",
+        "pinned_tweet_id": "2130518240703164836",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088699378252836865/1790624520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104657442588000258/TKo646Wb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 102,
+          "like_count": 1044,
+          "listed_count": 2,
+          "media_count": 56,
+          "tweet_count": 588
+        },
+        "url": "",
+        "username": "qihouu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

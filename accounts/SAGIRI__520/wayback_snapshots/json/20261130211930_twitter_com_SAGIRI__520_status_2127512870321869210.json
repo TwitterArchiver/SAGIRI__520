@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868259773067476992",
+    "conversation_id": "2125837408889643464",
+    "created_at": "2026-11-30T21:19:30.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T22:19:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127512870321869210"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1686995956330561536",
+          "start": 0,
+          "username": "angelos98809"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127512870321869210",
+    "in_reply_to_user_id": "1686995956330561536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125837408889643464",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@angelos98809 没事了整不了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868259773067476992",
+        "conversation_id": "2125837408889643464",
+        "created_at": "2026-11-30T21:19:30.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T22:19:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127512870321869210"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1686995956330561536",
+              "start": 0,
+              "username": "angelos98809"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127512870321869210",
+        "in_reply_to_user_id": "1686995956330561536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125837408889643464",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@angelos98809 没事了整不了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1686995956330561536",
+        "conversation_id": "2125837408889643464",
+        "created_at": "2026-11-26T06:21:49.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:21:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125837408889643464"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125837408889643464",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "If you are a populist who believes that the cultures and differences of other countries are insignificant and do not deserve respect, that the world does not need diversity, and that only the strength of your own country matters, then please block me, you fucking barbaric Chink"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2127512870321869210",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 387,
+          "following_count": 120,
+          "like_count": 508,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 792
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T07:03:00.000Z",
+        "description": "Luv Sic",
+        "id": "1686995956330561536",
+        "is_identity_verified": false,
+        "location": "Yokohama-shi Kanagawa",
+        "most_recent_tweet_id": "2125837408889643464",
+        "name": "Mulzzzz",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686995956330561536/1761295531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981643208120512512/sR9lAdou_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 165,
+          "like_count": 5210,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 25
+        },
+        "url": "",
+        "username": "angelos98809",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

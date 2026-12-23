@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125918509515538432"
+      ]
+    },
+    "author_id": "1868259773067476992",
+    "conversation_id": "2125918027917283557",
+    "created_at": "2026-11-26T11:44:08.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T12:44:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125918522949652759"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rBODRlU1Ah",
+          "end": 76,
+          "expanded_url": "https://x.com/SAGIRI__520/status/2125918522949652759/photo/1",
+          "media_key": "3_2125918509515538432",
+          "start": 53,
+          "url": "https://t.co/rBODRlU1Ah"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125918522949652759",
+    "in_reply_to_user_id": "1868259773067476992",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125918509515538432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125918027917283557",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "7:42\n服用一整瓶（120ml）\n有点苦但是整体可以接受\n为了实验准确，我没有服用止吐药物而且保持空腹 https://t.co/rBODRlU1Ah"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2125918509515538432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDHnu0aAAA7S1d.jpg",
+        "width": 1728
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2125918010846412800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDHKtIbAAAFRm3.jpg",
+        "width": 1728
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125918509515538432"
+          ]
+        },
+        "author_id": "1868259773067476992",
+        "conversation_id": "2125918027917283557",
+        "created_at": "2026-11-26T11:44:08.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:44:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125918522949652759"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rBODRlU1Ah",
+              "end": 76,
+              "expanded_url": "https://x.com/SAGIRI__520/status/2125918522949652759/photo/1",
+              "media_key": "3_2125918509515538432",
+              "start": 53,
+              "url": "https://t.co/rBODRlU1Ah"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125918522949652759",
+        "in_reply_to_user_id": "1868259773067476992",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125918509515538432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125918027917283557",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "7:42\n服用一整瓶（120ml）\n有点苦但是整体可以接受\n为了实验准确，我没有服用止吐药物而且保持空腹 https://t.co/rBODRlU1Ah"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125918010846412800"
+          ]
+        },
+        "author_id": "1868259773067476992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125918027917283557",
+        "created_at": "2026-11-26T11:42:10.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:42:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125918027917283557"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/inJ3jQ5uxD",
+              "end": 71,
+              "expanded_url": "https://x.com/SAGIRI__520/status/2125918027917283557/photo/1",
+              "media_key": "3_2125918010846412800",
+              "start": 48,
+              "url": "https://t.co/inJ3jQ5uxD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125918027917283557",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125918010846412800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Pabron 止咳液初体验\n药物报告在下面\n这是赛罗第一次面对400mg愈创甘油醚\n他能做到吗 https://t.co/inJ3jQ5uxD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2125918522949652759",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 387,
+          "following_count": 122,
+          "like_count": 490,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 758
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868259773067476992",
+    "conversation_id": "2117242654509654180",
+    "created_at": "2026-11-02T16:01:56.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T17:01:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117286092768690433"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1796898641392680960",
+          "start": 0,
+          "username": "Gisellezoeq1dv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117286092768690433",
+    "in_reply_to_user_id": "1796898641392680960",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117280824638984524",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gisellezoeq1dv what？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868259773067476992",
+        "conversation_id": "2117242654509654180",
+        "created_at": "2026-11-02T16:01:56.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T17:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117286092768690433"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1796898641392680960",
+              "start": 0,
+              "username": "Gisellezoeq1dv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117286092768690433",
+        "in_reply_to_user_id": "1796898641392680960",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117280824638984524",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gisellezoeq1dv what？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1796898641392680960",
+        "conversation_id": "2117242654509654180",
+        "created_at": "2026-11-02T15:41:00.000Z",
+        "display_text_range": [
+          13,
+          189
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:41:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117280824638984524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1868259773067476992",
+              "start": 0,
+              "username": "SAGIRI__520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117280824638984524",
+        "in_reply_to_user_id": "1868259773067476992",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117242654509654180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SAGIRI__520 Just got mine  yesterday from @ jettmart on Telegram. Delivery was quicker than I expected, and everything was packaged discreetly lol it was actually worth it not going to lie"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2117286092768690433",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 117,
+          "like_count": 475,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 729
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-01T13:37:15.000Z",
+        "description": "",
+        "id": "1796898641392680960",
+        "is_identity_verified": false,
+        "location": "Denver, CO",
+        "most_recent_tweet_id": "2117286033410719907",
+        "name": "Giselle zoey",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1796898641392680960/1793569619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117010475049250816/l5X7nxs__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 27,
+          "like_count": 618,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "Gisellezoeq1dv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868259773067476992",
+    "conversation_id": "2114357817675313200",
+    "created_at": "2026-10-26T11:02:23.000Z",
+    "display_text_range": [
+      9,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T12:02:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114673995316670905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2113817924519731200",
+          "start": 0,
+          "username": "cdbforz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114673995316670905",
+    "in_reply_to_user_id": "2113817924519731200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114546324066775337",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cdbforz 别这么说🖐😭🖐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868259773067476992",
+        "conversation_id": "2114357817675313200",
+        "created_at": "2026-10-26T11:02:23.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:02:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114673995316670905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2113817924519731200",
+              "start": 0,
+              "username": "cdbforz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114673995316670905",
+        "in_reply_to_user_id": "2113817924519731200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114546324066775337",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cdbforz 别这么说🖐😭🖐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113817924519731200",
+        "conversation_id": "2114357817675313200",
+        "created_at": "2026-10-26T02:35:04.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:35:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114546324066775337"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1868259773067476992",
+              "start": 0,
+              "username": "SAGIRI__520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114546324066775337",
+        "in_reply_to_user_id": "1868259773067476992",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114357817675313200",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SAGIRI__520 11111求"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2114673995316670905",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1776547339",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 363,
+          "following_count": 118,
+          "like_count": 468,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 715
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T02:22:41.000Z",
+        "description": "🚪20 只为圈钱吃蛋包饭\n想跟我聊天直接私信呀 本人很温良",
+        "id": "2113817924519731200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114605573979123727",
+        "name": "蛋包饭",
+        "pinned_tweet_id": "2114467094163333276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113817924519731200/1792867505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114585384483205120/j43sE7BA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 2,
+          "like_count": 242,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 185
+        },
+        "url": "",
+        "username": "cdbforz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

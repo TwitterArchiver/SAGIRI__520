@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1868259773067476992",
+    "conversation_id": "2131532458076340588",
+    "created_at": "2026-12-11T23:31:54.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T00:31:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131532458076340588"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2131532458076340588",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我就是这样的人啊，超级渴望被注意被重视，但是懒得用心打理任何一段关系，就连基本的共情都有圈层，情绪出口只有磕药割手睡大觉，明明有一万句话想说，费尽心思绞尽脑汁说了一句“我没事谢谢关心”什么都想要什么都做不到，就这样，我还是抓紧投胎吧，早死早超生，谁知道到下面到排多久"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1868259773067476992",
+        "conversation_id": "2131532458076340588",
+        "created_at": "2026-12-11T23:31:54.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T00:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131532458076340588"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131532458076340588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我就是这样的人啊，超级渴望被注意被重视，但是懒得用心打理任何一段关系，就连基本的共情都有圈层，情绪出口只有磕药割手睡大觉，明明有一万句话想说，费尽心思绞尽脑汁说了一句“我没事谢谢关心”什么都想要什么都做不到，就这样，我还是抓紧投胎吧，早死早超生，谁知道到下面到排多久"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2131532458076340588",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 119,
+          "like_count": 508,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 812
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

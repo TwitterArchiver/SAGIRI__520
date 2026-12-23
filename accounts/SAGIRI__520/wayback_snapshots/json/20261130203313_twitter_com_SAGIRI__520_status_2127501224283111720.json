@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127501214279757824"
+      ]
+    },
+    "author_id": "1868259773067476992",
+    "conversation_id": "2127501224283111720",
+    "created_at": "2026-11-30T20:33:13.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T21:33:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127501224283111720"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2wZePAyfCK",
+          "end": 74,
+          "expanded_url": "https://x.com/SAGIRI__520/status/2127501224283111720/photo/1",
+          "media_key": "3_2127501214279757824",
+          "start": 51,
+          "url": "https://t.co/2wZePAyfCK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127501224283111720",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127501214279757824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "血肉浮雕\n（注意）\n此为艺术造型设计，没有任何一个胳膊受到了伤害，并非真实伤疤，为特效化妆，注意识别 https://t.co/2wZePAyfCK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 517,
+        "media_key": "3_2127501214279757824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZnFRhbcAATSMO.jpg",
+        "width": 952
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127501214279757824"
+          ]
+        },
+        "author_id": "1868259773067476992",
+        "conversation_id": "2127501224283111720",
+        "created_at": "2026-11-30T20:33:13.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T21:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127501224283111720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2wZePAyfCK",
+              "end": 74,
+              "expanded_url": "https://x.com/SAGIRI__520/status/2127501224283111720/photo/1",
+              "media_key": "3_2127501214279757824",
+              "start": 51,
+              "url": "https://t.co/2wZePAyfCK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127501224283111720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127501214279757824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "血肉浮雕\n（注意）\n此为艺术造型设计，没有任何一个胳膊受到了伤害，并非真实伤疤，为特效化妆，注意识别 https://t.co/2wZePAyfCK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-15T11:40:43.000Z",
+        "description": "08/od/自伤/双向/宅属性/不登校/药代\n免费药物作用咨询\n欢迎扩列",
+        "id": "1868259773067476992",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2127501224283111720",
+        "name": "𓏵喵小懒𓏵",
+        "pinned_tweet_id": "2090861773717135702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868259773067476992/1793447575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045614545448865792/gGwNhUPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 387,
+          "following_count": 119,
+          "like_count": 507,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 786
+        },
+        "url": "",
+        "username": "SAGIRI__520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
